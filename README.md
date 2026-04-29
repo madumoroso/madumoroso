@@ -1,6 +1,6 @@
 ## Olá, eu sou a Madu! 👋
 
-Estudante de Desenvolvimento de Software apaixonada por tecnologia e design. Recentemente, concluí a trilha **SCTEC** em parceria com o **SENAI/SC** e o Governo de Santa Catarina.
+Estudante, apaixonada por tecnologia e design. Recentemente, concluí a trilha **SCTEC** em parceria com o **SENAI/SC** e o Governo de Santa Catarina.
 
 - 🌱 Atualmente estou aprendendo **JavaScript, HTML e CSS**.
 - 🚀 Focada em criar interfaces modernas e responsivas.
